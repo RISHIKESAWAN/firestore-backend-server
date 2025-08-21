@@ -1,0 +1,8 @@
+# dependencies
+node_modules/
+
+# firebase service account key
+serviceAccountKey.json
+
+# env file
+.env
